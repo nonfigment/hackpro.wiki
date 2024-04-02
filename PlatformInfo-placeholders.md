@@ -1,4 +1,4 @@
-Because of security reasons, I 've removed all sensitive data in that section and replaced it with placeholders:
+Because of security reasons, I've removed all sensitive data in that section and replaced it with placeholders:
 
     <dict>
 		<key>Automatic</key>
@@ -26,4 +26,4 @@ Because of security reasons, I 've removed all sensitive data in that section an
 			<key>SystemUUID</key>
 			<string>REPLACEWITHOWNDATA</string>
 		</dict>
-All fields that say REPLACEWITHOWNDATA must be replaces with the data obtained for your machine. 
+All fields that say REPLACEWITHOWNDATA must be replaced with the data obtained for your machine. 
